@@ -1,6 +1,6 @@
 cask "dzimplei" do
-  version "0.9.21"
-  sha256 "be50afdac5ef47bf90c8408cc71b51d4da353cc6ac4b0c35b0b273a2ec909073"
+  version "0.9.23"
+  sha256 "7347f0abaf65d0850a1be141e530db3bbf3c4d538fd06361118c1e0790b06901"
 
   url "https://github.com/t-shark-9/dzimplei/releases/download/v#{version}/dzimplei-mac-arm64.dmg"
   name "dzimplei"

@@ -1,12 +1,12 @@
 {
-    "version": "0.9.21",
+    "version": "0.9.23",
     "description": "Workspaces, agents and Claude Code sessions in one app",
     "homepage": "https://dzimplei.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/t-shark-9/dzimplei/releases/download/v0.9.21/dzimplei-windows-x64.exe#/dzimplei-setup.exe",
-            "hash": "1b1accca936e18b61cf6848661960b906a82bdc4b1745de1e3d3d110c6430918"
+            "url": "https://github.com/t-shark-9/dzimplei/releases/download/v0.9.23/dzimplei-windows-x64.exe#/dzimplei-setup.exe",
+            "hash": "d665bfad79662b25ad1f1724a86f6229c9c9a674a04f70f757eafebf78c19bd4"
         }
     },
     "installer": {
